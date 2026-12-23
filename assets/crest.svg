@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<path d="M60 5 105 22v34c0 29-18 48-45 59C33 104 15 85 15 56V22Z" fill="#123c58" stroke="#d9ad55" stroke-width="5"/>
+<path d="M28 35h64v43c-10 10-21 17-32 22-11-5-22-12-32-22Z" fill="#f5f7f4"/>
+<path d="M34 47q13-8 26 0 13-8 26 0v24q-13-8-26 0-13-8-26 0Z" fill="#fff" stroke="#087e78" stroke-width="3"/>
+<path d="M60 47v25" stroke="#087e78" stroke-width="2"/>
+<path d="M40 39h40" stroke="#e4b65b" stroke-width="4" stroke-linecap="round"/>
+<text x="60" y="91" font-family="Arial" font-size="10" text-anchor="middle" font-weight="bold" fill="#e4b65b">S2530</text>
+</svg>
