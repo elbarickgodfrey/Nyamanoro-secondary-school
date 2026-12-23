@@ -1,5 +1,8 @@
 NYAMANORO SECONDARY SCHOOL WEBSITE
 ===================================
+student name: ELBARICK GODFREY MASANJA
+registration no: 25100533350113
+course: BACHELOR OF COMPUTER SCIENCE
 
 Files
 - index.html: website content and page structure
